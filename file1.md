@@ -1,0 +1,5 @@
+feature
+f
+features
+
+featuring
